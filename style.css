@@ -1,0 +1,117 @@
+/* Custom CSS: page frame, animations and small helpers Tailwind does not cover */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Inter, system-ui, sans-serif;
+  color: #2A2522;
+  background: #E9E6E2;
+}
+
+[id] {
+  scroll-margin-top: 5rem;
+}
+
+/* Centered page frame like the reference screenshots */
+.page {
+  max-width: 1040px;
+  margin: 0 auto;
+  background: #fff;
+  box-shadow: 0 0 40px rgba(0, 0, 0, .08);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.font-serif {
+  letter-spacing: .1em;
+}
+
+/* Bag drawer + backdrop slide animation */
+#bag-drawer {
+  transform: translateX(100%);
+  transition: transform .3s ease;
+}
+
+#bag-drawer.open {
+  transform: translateX(0);
+}
+
+#bag-backdrop {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .3s;
+}
+
+#bag-backdrop.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Toasts */
+.toast {
+  animation: toast-in .25s ease;
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Shake for invalid fields */
+.shake {
+  animation: shake .4s;
+}
+
+@keyframes shake {
+
+  20%,
+  60% {
+    transform: translateX(-6px);
+  }
+
+  40%,
+  80% {
+    transform: translateX(6px);
+  }
+}
+
+/* Scroll fade-in sections */
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity .6s, transform .6s;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Selected colour dot / swatch ring */
+.swatch-ring {
+  outline: 1.5px solid transparent;
+  outline-offset: 2px;
+}
+
+.swatch-ring.selected {
+  outline-color: #F7842B;
+}
+
+#fruit {
+  transition: width .3s, height .3s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
