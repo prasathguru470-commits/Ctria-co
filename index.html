@@ -1,0 +1,251 @@
+
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Citra &amp; Co. — Sunlit objects for calm homes</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="page">
+    <div id="site-header"></div>
+
+    <main>
+      <!-- Title -->
+      <section class="px-7 pt-8 pb-8">
+        <h1 class="font-serif text-[22px] md:text-[26px] leading-tight uppercase font-bold">Sunlit objects &amp;
+          elements<br><span class="text-citrus">for calm homes</span></h1>
+      </section>
+
+      <!-- Hero / signature collection -->
+      <section id="hero" class="bg-sand grid md:grid-cols-[42%_58%] md:min-h-[300px]" aria-label="Signature collection">
+        <div class="px-7 py-8">
+          <p class="text-[11px] text-ink/60 max-w-[260px] leading-relaxed">Handmade ceramics, dried botanicals and warm
+            citrus tones — curated pieces that bring the slow glow of a late afternoon into every room.</p>
+          <p id="greeting" class="text-[9px] font-semibold tracking-[.22em] uppercase text-citrus mt-3"></p>
+          <h2 class="font-serif uppercase font-bold text-[13px] mt-7">Our signature collection</h2>
+          <div class="flex items-center gap-2 mt-2.5">
+            <div id="finish-dots" class="flex gap-2.5 pl-1"></div>
+            <span id="finish-label" class="text-[10px] text-ink/50 ml-2"></span>
+          </div>
+          <p class="text-[10.5px] text-ink/60 max-w-[270px] leading-relaxed mt-3">Each vessel is thrown by hand in small
+            batches, glazed in soft mineral whites and peach clay. Pair them with seasonal stems for an effortless still
+            life.</p>
+          <a href="shop.html"
+            class="inline-block mt-6 bg-citrus text-white text-[9px] font-semibold tracking-[.25em] uppercase px-7 py-3">Shop
+            now</a>
+        </div>
+        <div data-art="hero" class="h-64 md:h-auto"></div>
+      </section>
+
+      <!-- Stats + testimonials -->
+      <section class="reveal grid md:grid-cols-[38%_62%]" aria-label="Customer stories">
+        <div class="bg-paper flex items-center gap-10 px-10 py-8">
+          <div>
+            <p class="font-serif text-[22px] text-citrus"><span data-count="12">0</span>k+</p>
+            <p class="text-[8.5px] tracking-[.2em] uppercase text-ink/40">Happy homes</p>
+          </div>
+          <div>
+            <p class="font-serif text-[22px] text-citrus"><span data-count="340">0</span></p>
+            <p class="text-[8.5px] tracking-[.2em] uppercase text-ink/40">Handmade pieces</p>
+          </div>
+        </div>
+        <div id="testimonials" class="bg-glow text-white px-6 py-6 flex items-center gap-4">
+          <span class="font-serif text-3xl leading-none self-start" aria-hidden="true">“</span>
+          <div class="flex-1 text-right">
+            <p id="quote-text" class="text-[10.5px] leading-snug"></p>
+            <p id="quote-author" class="text-[8.5px] tracking-[.22em] uppercase text-white/75 mt-1.5"></p>
+            <div id="quote-dots" class="flex justify-end gap-1 mt-2"></div>
+          </div>
+          <div class="flex gap-1.5">
+            <button id="quote-prev" class="border border-white/70 w-7 h-6 text-[11px]"
+              aria-label="Previous testimonial">←</button>
+            <button id="quote-next" class="bg-white text-citrus w-7 h-6 text-[11px]"
+              aria-label="Next testimonial">→</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Collections + fresh picks -->
+      <section class="reveal grid md:grid-cols-3 mt-16 md:min-h-[190px]" aria-label="Collections">
+        <div data-art="slices" class="bg-mist h-44 md:h-auto"></div>
+        <div class="bg-paper px-6 py-8 text-center">
+          <h2 id="col-title" class="font-serif uppercase text-citrus text-[13px] tracking-[.3em]"></h2>
+          <p id="col-text" class="text-[10px] text-ink/50 mt-3"></p>
+          <a id="col-link" href="shop.html" class="block bg-white mt-3 py-3 shadow-sm">
+            <div id="col-items" class="flex justify-center gap-5 text-[8px] tracking-[.2em] uppercase text-ink/50">
+            </div>
+          </a>
+          <div id="col-dots" class="flex justify-center gap-2 mt-4 text-citrus"></div>
+        </div>
+        <div class="bg-glow text-white px-6 py-6 flex flex-col items-center">
+          <div class="w-full flex justify-between text-[9px] font-semibold tracking-[.25em] uppercase"><span>Fresh
+              picks</span><span id="fruit-name"></span></div>
+          <div id="fruit" class="my-2"></div>
+          <div class="flex gap-2 self-start">
+            <button id="fruit-prev" class="border border-white w-6 h-6 rounded-full text-[10px]"
+              aria-label="Previous orange">←</button>
+            <button id="fruit-next" class="bg-white text-citrus w-6 h-6 rounded-full text-[10px]"
+              aria-label="Next orange">→</button>
+          </div>
+          <p id="fruit-size" class="sr-only"></p>
+        </div>
+      </section>
+
+      <!-- Crafted slowly -->
+      <section id="about" class="reveal px-7 py-14 grid md:grid-cols-[32%_68%] gap-8 items-center">
+        <div>
+          <h2 class="font-serif uppercase text-[14px] font-bold leading-snug">Crafted slowly, <span
+              class="text-citrus">delivered warmly</span></h2>
+          <p class="text-[10.5px] text-ink/60 mt-3 leading-relaxed">Every order is wrapped in recycled paper and dried
+            orange peel — a small, fragrant hello from our studio.</p>
+          <p class="font-serif italic text-[10px] text-ink/40 mt-3 tracking-normal">Since 2019 · Kandy · 7 years of
+            making</p>
+        </div>
+        <div class="grid sm:grid-cols-3 gap-3 text-center">
+          <div
+            class="border border-citrus/70 px-4 py-5 shadow-[0_8px_30px_rgba(247,132,43,.18)] transition hover:-translate-y-1">
+            <p class="text-[8px] tracking-[.22em] uppercase text-ink/40">Free shipping</p>
+            <p class="font-serif text-[20px] text-citrus font-bold">$80</p>
+            <p class="text-[9px] text-ink/40">orders over $80</p>
+          </div>
+          <div class="border border-sand px-4 py-5 transition hover:-translate-y-1 hover:shadow-md">
+            <p class="text-[8px] tracking-[.22em] uppercase text-ink/40">Handmade</p>
+            <p class="font-serif text-[20px] text-citrus font-bold">100%</p>
+            <p class="text-[9px] text-ink/40">small-batch ceramics</p>
+          </div>
+          <div class="border border-sand px-4 py-5 transition hover:-translate-y-1 hover:shadow-md">
+            <p class="text-[8px] tracking-[.22em] uppercase text-ink/40">Easy returns</p>
+            <p class="font-serif text-[20px] text-citrus font-bold">30d</p>
+            <p class="text-[9px] text-ink/40">no questions asked</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Studio pick -->
+      <section class="reveal bg-mist grid md:grid-cols-2 items-center" aria-label="Studio pick">
+        <div class="relative h-64 md:h-[320px]">
+          <div data-art="pick" class="absolute inset-0 pb-6"></div>
+          <span class="absolute top-7 left-12 bg-white text-[8px] tracking-[.2em] uppercase px-2 py-1">New</span>
+          <span class="absolute top-7 left-[46%] bg-white text-[8px] tracking-[.2em] uppercase px-2 py-1">$56</span>
+          <button data-add="citrus-fruit-bowl"
+            class="absolute left-12 bottom-8 bg-white text-citrus text-[8px] font-semibold tracking-[.2em] uppercase px-3 py-2">+
+            Add the bowl</button>
+        </div>
+        <div class="m-6 md:m-8">
+          <div class="bg-white shadow-[0_20px_50px_rgba(0,0,0,.12)] p-5 flex gap-4">
+            <div class="flex-1">
+              <div class="flex justify-between text-[8px] font-semibold tracking-[.22em] uppercase text-citrus">
+                <span>Studio pick</span><span>★ 4.9</span></div>
+              <h2 class="font-serif uppercase font-bold text-[13px] mt-2">Amber Bud Vase</h2>
+              <p id="pick-finish" class="text-[8px] tracking-[.2em] uppercase text-ink/40"></p>
+              <div class="flex justify-center my-3">
+                <div class="w-24 h-24 rounded-full bg-citrus-soft p-3">
+                  <div id="pick-vase" class="w-full h-full"></div>
+                </div>
+              </div>
+              <p class="text-[10px] text-ink/60 leading-relaxed">Hand-glazed stoneware, 14cm. Perfect for a single stem
+                or dried grass.</p>
+              <div class="flex justify-between mt-4">
+                <a href="shop.html?product=amber-bud-vase"
+                  class="bg-citrus-soft text-citrus text-[8px] font-semibold tracking-[.2em] uppercase px-4 py-2.5">Details</a>
+                <button data-add="amber-bud-vase"
+                  class="bg-citrus text-white text-[8px] font-semibold tracking-[.2em] uppercase px-5 py-2.5">Add —
+                  $48</button>
+              </div>
+            </div>
+            <div id="swatches" class="flex flex-col gap-2 border border-sand rounded-xl p-2 self-start"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Journal + shop the look -->
+      <section id="journal" class="reveal grid md:grid-cols-[34%_34%_32%] mt-16">
+        <div class="bg-gradient-to-br from-glow to-citrus text-white px-7 py-8">
+          <h2 class="font-serif uppercase text-[16px] leading-snug">Designing for<br>stillness</h2>
+          <p class="text-[10px] mt-3 text-white/90 leading-relaxed">Our journal explores the small details that make a
+            home feel restful — natural light, honest materials and the colour of ripe fruit.</p>
+          <div class="mt-6 flex gap-4 text-[8px] font-semibold tracking-[.22em] uppercase">
+            <button id="journal-toggle" class="border-b border-white/70 pb-0.5" aria-expanded="false">Read the
+              journal</button>
+            <a href="#journal" class="border-b border-white/70 pb-0.5">Styling guide</a>
+          </div>
+        </div>
+        <div class="px-6 py-8">
+          <p class="text-[8px] tracking-[.22em] uppercase text-ink/40">Journal · <span id="read-time">05 min</span></p>
+          <h3 class="font-serif uppercase font-bold text-[12px] mt-1.5">Five ways to style <span
+              class="text-citrus">citrus tones</span></h3>
+          <p class="text-[10px] text-ink/60 mt-2 leading-relaxed">Warm oranges pair beautifully with chalky whites and
+            soft greys. Start with one hero object and build around it.</p>
+          <p class="text-[8px] tracking-[.22em] uppercase font-semibold mt-3">Inside</p>
+          <ul class="text-[10px] text-ink/60 mt-1 space-y-0.5">
+            <li>— Choosing a focal piece</li>
+            <li>— Layering texture with dried stems</li>
+            <li>— Balancing warm and cool</li>
+          </ul>
+          <ul id="journal-more" class="hidden text-[10px] text-ink/60 mt-0.5 space-y-0.5">
+            <li>— Grouping objects in odd numbers</li>
+            <li>— Letting morning light do the work</li>
+          </ul>
+        </div>
+        <div class="bg-mist px-5 py-6">
+          <p class="text-center font-serif text-citrus uppercase text-[11px] tracking-[.25em] font-bold">Shop the look
+          </p>
+          <div class="bg-white p-3 mt-3 shadow-sm">
+            <div class="flex justify-between items-center text-[8px] tracking-[.2em] uppercase"><span>Morning
+                set</span><span class="bg-citrus text-white px-1.5 py-0.5 font-semibold">$96</span></div>
+            <div data-art="look" class="h-20 mt-2 bg-paper"></div>
+          </div>
+          <button data-add="morning-set"
+            class="w-full bg-citrus-soft text-citrus text-[8px] font-semibold tracking-[.22em] uppercase py-3 mt-3">Add
+            set to bag</button>
+        </div>
+      </section>
+
+      <!-- Visit + newsletter -->
+      <section class="reveal px-7 py-14 grid md:grid-cols-[40%_60%] gap-6 items-center">
+        <div>
+          <h2 class="font-serif uppercase text-citrus text-[13px] tracking-[.25em] font-bold">Visit our studio</h2>
+          <p class="text-[8px] tracking-[.22em] uppercase text-ink/40 mt-1.5">Open Thu – Sun · 10am – 6pm</p>
+          <p class="text-[10.5px] text-ink/60 mt-3 max-w-[260px] leading-relaxed">Come by for tea, browse seconds at
+            studio prices, or book a private pottery session for two.</p>
+          <a href="studio.html#booking"
+            class="inline-block mt-5 bg-citrus text-white text-[9px] font-semibold tracking-[.25em] uppercase px-6 py-3">Book
+            a visit</a>
+        </div>
+        <div class="bg-mist px-6 py-6 flex justify-between gap-4">
+          <div class="flex-1">
+            <p class="text-[8px] font-semibold tracking-[.22em] uppercase text-citrus">The Citra letter</p>
+            <h2 class="font-serif uppercase font-bold text-[13px] mt-1">Seasonal notes, once a month</h2>
+            <p class="text-[10px] text-ink/50 mt-1">New collections, studio stories and 10% off your first order.</p>
+            <form id="newsletter" class="flex mt-4 max-w-[300px]" novalidate>
+              <label for="news-email" class="sr-only">Email address</label>
+              <input id="news-email" type="email" placeholder="Your email"
+                class="flex-1 min-w-0 border border-ink/10 bg-white px-3 py-2 text-[10px]">
+              <button type="submit"
+                class="bg-citrus text-white text-[8px] font-semibold tracking-[.25em] uppercase px-5">Join</button>
+            </form>
+            <p id="news-msg" class="text-[10px] mt-2 min-h-[1rem]" aria-live="polite"></p>
+          </div>
+          <div data-art="plant" class="hidden sm:block w-16 h-24"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+  </div>
+
+  <script src="js/art.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+
+</html>
