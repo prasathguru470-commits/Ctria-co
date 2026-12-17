@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Studio &amp; Bookings — Citra &amp; Co.</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="page">
+        <div id="site-header"></div>
+
+        <main>
+            <!-- Hero + live opening hours -->
+            <section class="bg-sand">
+                <div class="px-7 py-12 grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <p class="text-[11px] tracking-widest uppercase text-ink/50">Home / <span
+                                class="text-citrus">Studio</span></p>
+                        <h1 class="font-serif text-4xl uppercase font-bold mt-3">Visit our studio<br><span
+                                class="text-citrus">in the hills of Kandy</span></h1>
+                        <p class="mt-3 text-xs text-ink/70 max-w-md">Come by for tea, browse seconds at studio prices,
+                            or book a private pottery session for two. We keep the kettle warm.</p>
+                        <div class="mt-6 flex gap-3">
+                            <a href="#booking"
+                                class="bg-citrus text-white text-xs tracking-widest uppercase px-6 py-3">Book a
+                                visit</a>
+                            <a href="#faq"
+                                class="border border-citrus text-citrus text-xs tracking-widest uppercase px-6 py-3">Questions</a>
+                        </div>
+                    </div>
+                    <div class="bg-white shadow-lg p-5">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h2 class="font-serif uppercase">Opening hours</h2>
+                                <p id="status-sub" class="text-[11px] text-ink/50 mt-1"></p>
+                            </div>
+                            <span id="status-badge"
+                                class="text-[10px] tracking-widest uppercase px-2 py-1 rounded-full"></span>
+                        </div>
+                        <ul id="hours-list" class="mt-3 text-xs"></ul>
+                        <p class="mt-3 text-[11px] text-ink/50">12 Peradeniya Road, Kandy · <span
+                                class="text-citrus">+94 81 234 5678</span></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Experience cards -->
+            <section class="px-7 py-12" aria-labelledby="exp-title">
+                <div class="flex justify-between items-end mb-4">
+                    <h2 id="exp-title" class="font-serif uppercase text-lg">Ways to spend <span class="text-citrus">the
+                            afternoon</span></h2>
+                    <p class="text-[11px] tracking-widest uppercase text-ink/50">Click one to start booking</p>
+                </div>
+                <div id="experience-cards" class="grid md:grid-cols-3 gap-4"></div>
+            </section>
+
+            <!-- Booking form + saved bookings -->
+            <section id="booking" class="grid lg:grid-cols-[2fr_1fr]">
+                <div class="bg-mist px-7 py-10">
+                    <form id="booking-form" novalidate>
+                        <p class="text-[11px] tracking-widest uppercase text-citrus">Bookings</p>
+                        <h2 class="font-serif text-xl uppercase">Reserve your visit</h2>
+                        <p class="text-xs text-ink/60 mb-4">We're open Thursday to Sunday. Fields marked * are required.
+                        </p>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div class="sm:col-span-2">
+                                <label for="name"
+                                    class="block text-[11px] tracking-widest uppercase text-ink/60 mb-1">Full name
+                                    *</label>
+                                <input id="name" name="name" type="text" autocomplete="name"
+                                    class="w-full border border-sand px-3 py-2 bg-white">
+                                <p data-error="name" class="text-xs text-red-500 mt-1"></p>
+                            </div>
+                            <div>
+                                <label for="email"
+                                    class="block text-[11px] tracking-widest uppercase text-ink/60 mb-1">Email *</label>
+                                <input id="email" name="email" type="email" autocomplete="email"
+                                    class="w-full border border-sand px-3 py-2 bg-white">
+                                <p data-error="email" class="text-xs text-red-500 mt-1"></p>
+                            </div>
+                            <div>
+                                <label for="phone"
+                                    class="block text-[11px] tracking-widest uppercase text-ink/60 mb-1">Phone</label>
+                                <input id="phone" name="phone" type="tel" placeholder="+94 7X XXX XXXX"
+                                    class="w-full border border-sand px-3 py-2 bg-white">
+                                <p data-error="phone" class="text-xs text-red-500 mt-1"></p>
+                            </div>
+                            <div>
+                                <label for="experience"
+                                    class="block text-[11px] tracking-widest uppercase text-ink/60 mb-1">Experience
+                                    *</label>
+                                <select id="experience" name="experience"
+                                    class="w-full border border-sand px-3 py-2 bg-white"></select>
+                                <p data-error="experience" class="text-xs text-red-500 mt-1"></p>
+                            </div>
+                            <div>
+                                <label for="guests"
+                                    class="block text-[11px] tracking-widest uppercase text-ink/60 mb-1">Guests
+                                    *</label>
+                                <input id="guests" name="guests" type="number" value="1"
+                                    class="w-full border border-sand px-3 py-2 bg-white">
+                                <p data-error="guests" class="text-xs text-red-500 mt-1"></p>
+                            </div>
+                            <div>
+                                <label for="date"
+                                    class="block text-[11px] tracking-widest uppercase text-ink/60 mb-1">Date *</label>
+                                <input id="date" name="date" type="date"
+                                    class="w-full border border-sand px-3 py-2 bg-white">
+                                <p data-error="date" class="text-xs text-red-500 mt-1"></p>
+                            </div>
+                            <div>
+                                <label for="time"
+                                    class="block text-[11px] tracking-widest uppercase text-ink/60 mb-1">Time *</label>
+                                <select id="time" name="time"
+                                    class="w-full border border-sand px-3 py-2 bg-white"></select>
+                                <p data-error="time" class="text-xs text-red-500 mt-1"></p>
+                            </div>
+                            <div class="sm:col-span-2">
+                                <div class="flex justify-between"><label for="message"
+                                        class="block text-[11px] tracking-widest uppercase text-ink/60 mb-1">Anything we
+                                        should know?</label><span id="msg-count" class="text-[11px] text-ink/50">0 /
+                                        300</span></div>
+                                <textarea id="message" name="message" rows="4" maxlength="300"
+                                    class="w-full border border-sand px-3 py-2 bg-white"></textarea>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-between mt-4">
+                            <p class="text-xs">Total: <span id="total" class="font-serif text-xl text-citrus">$0</span>
+                            </p>
+                            <button type="submit"
+                                class="bg-citrus text-white text-xs tracking-widest uppercase px-8 py-3">Confirm
+                                booking</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="px-7 py-10">
+                    <aside aria-labelledby="bookings-title">
+                        <div class="flex justify-between items-center mb-3">
+                            <h2 id="bookings-title" class="font-serif uppercase">Your bookings</h2>
+                            <span id="booking-count" class="bg-citrus text-white text-xs px-2 py-0.5">0</span>
+                        </div>
+                        <div id="bookings-list" class="space-y-3"></div>
+                    </aside>
+                    <div data-art="plant" class="w-20 h-28 mt-10 ml-auto"></div>
+                </div>
+            </section>
+
+            <!-- FAQ accordion -->
+            <section id="faq" class="px-7 py-12 grid md:grid-cols-[1fr_2fr] gap-8">
+                <div>
+                    <h2 class="font-serif uppercase text-lg">Good to <span class="text-citrus">know</span></h2>
+                    <p class="text-xs text-ink/60 mt-2">Still wondering about something? Send us a note through the
+                        booking form and we'll reply within a day.</p>
+                    <button id="faq-toggle-all"
+                        class="mt-4 text-[11px] tracking-widest uppercase text-citrus border-b border-citrus">Open
+                        all</button>
+                </div>
+                <div id="faq-list" class="border-t border-sand"></div>
+            </section>
+        </main>
+
+        <div id="site-footer"></div>
+    </div>
+
+    <script src="js/art.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/studio.js"></script>
+</body>
+
+</html>
