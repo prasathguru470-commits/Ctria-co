@@ -1,0 +1,15 @@
+/* Product data – used by the bag (all pages) and the Shop page */
+const PRODUCTS = [
+    { id: 'amber-bud-vase', name: 'Amber Bud Vase', price: 48, category: 'vases', rating: 4.9, badge: 'Studio pick', size: '14cm', material: 'Stoneware', description: 'Hand-glazed stoneware, 14cm. Perfect for a single stem or dried grass.' },
+    { id: 'chalk-moon-vase', name: 'Chalk Moon Vase', price: 64, category: 'vases', rating: 4.8, badge: 'Bestseller', size: '22cm × 22cm', material: 'Stoneware', description: 'A round, chalky white vessel with a matte mineral glaze. Made for olive branches.' },
+    { id: 'peach-column-vase', name: 'Peach Column Vase', price: 42, category: 'vases', rating: 4.6, badge: '', size: '24cm', material: 'Peach clay', description: 'Tall and slender in soft peach clay. Lovely in pairs on a shelf.' },
+    { id: 'citrus-fruit-bowl', name: 'Citrus Fruit Bowl', price: 56, category: 'tableware', rating: 4.7, badge: 'New', size: '28cm', material: 'Porcelain', description: 'A wide, deep bowl thrown for piles of oranges and fruit.' },
+    { id: 'morning-cup', name: 'Morning Cup', price: 18, category: 'tableware', rating: 4.8, badge: '', size: '9cm', material: 'Stoneware', description: 'Hold a generous 300ml of tea or coffee. Glazed inside, matte outside.' },
+    { id: 'trinket-dish', name: 'Trinket Dish', price: 24, category: 'tableware', rating: 4.5, badge: '', size: '10cm', material: 'Porcelain', description: 'A small dish for rings, keys or a slice of something sweet.' },
+    { id: 'golden-hour-candle', name: 'Golden Hour Candle', price: 24, category: 'candles', rating: 4.9, badge: 'Bestseller', size: '200g', material: 'Soy wax', description: 'Warm amber and neroli, hand-poured in small batches.' },
+    { id: 'orange-peel-tin', name: 'Orange Peel Tin', price: 16, category: 'candles', rating: 4.4, badge: '', size: '90g', material: 'Soy wax', description: 'A travel tin with a bright, zesty orange-peel scent.' },
+    { id: 'dried-pampas-bundle', name: 'Dried Pampas Bundle', price: 22, category: 'botanicals', rating: 4.6, badge: '', size: '60cm', material: 'Dried grass', description: 'Fluffy, naturally dried pampas that lasts for years.' },
+    { id: 'olive-stem-bunch', name: 'Olive Stem Bunch', price: 28, category: 'botanicals', rating: 4.7, badge: '', size: '50cm', material: 'Preserved olive', description: 'Preserved olive stems with silvery green leaves.' },
+    { id: 'dried-citrus-garland', name: 'Dried Citrus Garland', price: 29, category: 'botanicals', rating: 4.8, badge: 'New', size: '1.5m', material: 'Dried orange', description: 'Dried orange slices strung on natural twine, ready to hang.' },
+    { id: 'morning-set', name: 'Morning Set', price: 96, category: 'sets', rating: 4.9, badge: '', size: 'Set of 3', material: 'Mixed', description: 'A cup, a vase and a candle for slow mornings.' }
+];
