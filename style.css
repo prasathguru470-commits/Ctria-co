@@ -14,11 +14,12 @@ body {
 }
 
 /* Centered page frame like the reference screenshots */
-.page {
-  max-width: 1040px;
-  margin: 0 auto;
+/* 
+ */.page {
+  width: 100%;
+  max-width: none;
+  margin: 0;
   background: #fff;
-  box-shadow: 0 0 40px rgba(0, 0, 0, .08);
   font-size: 12px;
   line-height: 1.6;
 }
